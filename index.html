@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Overview & Technology - Cardio AI</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+            line-height: 1.8; color: #1f2937; 
+            background: linear-gradient(135deg, #002060 0%, #003d8f 100%);
+            min-height: 100vh; padding: 40px 20px;
+        }
+        .container {
+            max-width: 1000px; margin: 0 auto; background: white; border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3); padding: 60px 70px;
+        }
+        .header {
+            text-align: center; margin-bottom: 40px; padding-bottom: 30px;
+            border-bottom: 3px solid #002060;
+        }
+        .header h1 {
+            font-size: 2.5em; color: #002060; margin-bottom: 10px; 
+            letter-spacing: -0.5px; font-weight: 700;
+        }
+        h2 {
+            color: #002060; font-size: 1.9em; margin: 40px 0 20px 0;
+            padding-bottom: 12px; border-bottom: 2px solid #002060;
+            font-weight: 700;
+        }
+        h3 {
+            color: #003d8f; font-size: 1.4em; margin: 30px 0 15px 0;
+            font-weight: 600;
+        }
+        p {
+            margin-bottom: 18px; font-size: 1.05em; 
+            text-align: left; line-height: 1.8;
+        }
+        ul, ol {
+            margin: 20px 0 20px 40px;
+        }
+        li {
+            margin-bottom: 12px; font-size: 1.05em; line-height: 1.7;
+        }
+        table {
+            width: 100%; border-collapse: collapse; margin: 25px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); font-size: 0.95em;
+        }
+        th, td {
+            padding: 14px; border: 1px solid #e5e7eb; text-align: left;
+        }
+        th {
+            background: #002060; color: white; font-weight: 600;
+            text-align: center;
+        }
+        td {
+            text-align: center;
+        }
+        tr:nth-child(even) {
+            background: #f8fafc;
+        }
+        .back-link {
+            display: inline-block; margin-bottom: 25px; color: white;
+            background: #002060; padding: 12px 24px; border-radius: 8px;
+            text-decoration: none; font-weight: 600; font-size: 1em;
+            transition: all 0.3s ease;
+        }
+        .back-link:hover {
+            background: #003d8f; transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 32, 96, 0.3);
+        }
+        .footer {
+            margin-top: 60px; padding-top: 30px; border-top: 2px solid #e5e7eb;
+            text-align: center; color: #64748b; font-size: 0.95em;
+        }
+        strong {
+            color: #002060; font-weight: 600;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 40px 30px; }
+            body { padding: 20px 10px; }
+            h1 { font-size: 2em !important; }
+            h2 { font-size: 1.5em !important; }
+            h3 { font-size: 1.2em !important; }
+        }
+        @media print {
+            body { background: white; padding: 0; }
+            .container { box-shadow: none; padding: 40px; }
+            .back-link { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="https://cardioai-data-room-live.vercel.app/" class="back-link">← Back to Data Room</a>
+        <div class="header">
+            <h1>Product Overview & Technology</h1>
+        </div>
+        <p>CARDIO AI</p>
+<p>Product Overview & Technology Documentation</p>
+<p>Unified Master Orchestrator with 3 Integrated Subsystems</p>
+<h2>Platform Architecture Overview</h2>
+<p>Cardio AI is built on a sophisticated Unified Master Orchestrator architecture that coordinates three specialized subsystems to deliver comprehensive cardiovascular care. The platform integrates real-time device monitoring, advanced AI diagnostics, medical imaging analysis, and validated risk prediction into a seamless clinical workflow that processes patient data from initial vital signs through final treatment recommendations.</p>
+<h2>Master Orchestrator: Central Coordination Engine</h2>
+<p>The Master Orchestrator serves as the central intelligence hub managing all subsystems with real-time task routing, load balancing, and state management. This sophisticated coordination layer ensures optimal resource utilization, automatic error recovery, and comprehensive performance monitoring across the entire platform.</p>
+<h3>Core Orchestrator Functions</h3>
+<p>Task Routing</p>
+<p>Intelligent routing of clinical tasks across all subsystems based on task type, priority, and system capacity:</p>
+<ul>
+<li>Queue Management: Prioritized task queues ensure critical clinical data is processed first</li>
+<li>Priority Sorting: Dynamic prioritization based on clinical urgency and data freshness</li>
+<li>Subsystem Selection: Automatic routing to CardioAI Platform, IoMT Platform, or PACS/DICOM Platform</li>
+</ul>
+<p>Load Balancing</p>
+<p>Optimal resource distribution ensures maximum efficiency and consistent performance:</p>
+<ul>
+<li>Agent Distribution: Dynamic workload distribution across 7 specialized AI agents</li>
+<li>Resource Allocation: Intelligent compute resource management based on task complexity</li>
+<li>Throughput Optimization: Continuous monitoring and adjustment to maximize patient processing capacity</li>
+</ul>
+<p>State Management</p>
+<p>Real-time tracking of all clinical workflows from initiation to completion:</p>
+<ul>
+<li>Task Lifecycle Tracking: Complete audit trail of every clinical data processing step</li>
+<li>Status Monitoring: Real-time visibility into processing status across all subsystems</li>
+<li>Result Aggregation: Synthesis of outputs from multiple agents into comprehensive clinical reports</li>
+</ul>
+<p>Event Broadcasting</p>
+<p>Instant alerts and notifications ensure clinicians receive critical information immediately:</p>
+<ul>
+<li>Real-time Notifications: Instant push notifications for critical findings</li>
+<li>WebSocket Events: Low-latency event streaming to connected clients</li>
+<li>Alert Distribution: Multi-channel delivery (SMS, email, in-app) based on urgency</li>
+</ul>
+<p>Error Recovery</p>
+<p>Automatic failover and retry mechanisms ensure continuous operation:</p>
+<ul>
+<li>Automatic Retry Logic: Intelligent retry with exponential backoff for transient failures</li>
+<li>Fallback Strategies: Alternative processing paths when primary agents are unavailable</li>
+<li>Failure Handling: Graceful degradation and detailed error logging for troubleshooting</li>
+</ul>
+<p>Metrics Collection</p>
+<p>Comprehensive performance monitoring and analytics drive continuous improvement:</p>
+<ul>
+<li>Performance Monitoring: Real-time tracking of processing latency, throughput, and resource utilization</li>
+<li>Health Checks: Continuous monitoring of all agents and subsystem availability</li>
+<li>Analytics Tracking: Detailed usage analytics and clinical outcome tracking</li>
+</ul>
+<h2>Subsystem 1: CardioAI Platform - 7 Specialized AI Agents</h2>
+<p>The CardioAI Platform features seven specialized AI agents that work collaboratively to provide comprehensive cardiac analysis. Each agent is optimized for specific data types and clinical tasks, working in parallel to deliver rapid, accurate assessments.</p>
+<h3>1. ECG Agent - Advanced Electrocardiogram Analysis</h3>
+<p>The ECG Agent provides real-time analysis of electrocardiogram data with clinical-grade accuracy:</p>
+<ul>
+<li>STEMI/NSTEMI Detection: Automatic identification of ST-elevation and non-ST-elevation myocardial infarction with time-to-detection under 10 seconds</li>
+<li>Arrhythmia Classification: Detection of atrial fibrillation, ventricular tachycardia, bradycardia, and other rhythm abnormalities</li>
+<li>ICD-10 Coding: Automatic generation of appropriate diagnostic codes for billing and documentation</li>
+</ul>
+<h3>2. Echo Agent - Comprehensive Echocardiography Analysis</h3>
+<p>The Echo Agent processes ultrasound imaging data to assess cardiac structure and function:</p>
+<ul>
+<li>HFrEF/HFpEF Assessment: Differentiation between heart failure with reduced and preserved ejection fraction</li>
+<li>Valve Function Analysis: Quantitative assessment of aortic, mitral, tricuspid, and pulmonary valve function</li>
+<li>Ejection Fraction Calculation: Automated measurement of left ventricular ejection fraction using Simpson's biplane method</li>
+</ul>
+<h3>3. Lab Agent - Biomarker Analysis and Trend Detection</h3>
+<p>The Lab Agent analyzes laboratory values and identifies clinically significant patterns:</p>
+<ul>
+<li>Troponin & BNP Analysis: Interpretation of cardiac biomarkers in context of clinical presentation</li>
+<li>Lipid Profile Assessment: Comprehensive lipid analysis including LDL, HDL, triglycerides, and total cholesterol</li>
+<li>Biomarker Trends: Temporal analysis identifying concerning trends before they become critical</li>
+</ul>
+<h3>4. Risk Agent - Predictive Risk Assessment</h3>
+<p>The Risk Agent employs validated scoring systems to predict patient outcomes:</p>
+<ul>
+<li>TIMI & GRACE Scoring: Thrombolysis in Myocardial Infarction and Global Registry of Acute Coronary Events risk scores</li>
+<li>Mortality Risk: Short-term and long-term mortality prediction for acute coronary syndromes</li>
+<li>10-Year CVD Prediction: Framingham and ASCVD risk scores for primary prevention</li>
+</ul>
+<h3>5. Diagnostic Agent - Evidence-Based Diagnostic Synthesis</h3>
+<p>The Diagnostic Agent integrates findings from all other agents to formulate comprehensive diagnoses:</p>
+<ul>
+<li>Evidence Synthesis: Integration of ECG, echo, lab, and risk data into unified clinical picture</li>
+<li>Differential Diagnosis: Ranked list of possible diagnoses with supporting evidence</li>
+<li>Decision Support: Clinical decision support aligned with ACC/AHA guidelines</li>
+</ul>
+<h3>6. Treatment Agent - Personalized Treatment Recommendations</h3>
+<p>The Treatment Agent generates evidence-based treatment plans tailored to individual patients:</p>
+<ul>
+<li>Protocol Generation: Automated creation of treatment protocols based on current guidelines</li>
+<li>Drug Recommendations: Medication selection considering patient-specific factors and contraindications</li>
+<li>Dosage Optimization: Personalized dosing based on renal function, weight, and other factors</li>
+</ul>
+<h3>7. Prognosis Agent - Outcome Prediction and Care Planning</h3>
+<p>The Prognosis Agent forecasts patient outcomes and recommends appropriate follow-up:</p>
+<ul>
+<li>Outcome Prediction: Statistical modeling of readmission risk and major adverse cardiac events</li>
+<li>Survival Analysis: Long-term survival prediction using validated prognostic models</li>
+<li>Follow-up Planning: Personalized follow-up schedules based on risk stratification</li>
+</ul>
+<h2>Subsystem 2: IoMT Platform - Real-Time Device Monitoring</h2>
+<p>The Internet of Medical Things (IoMT) Platform enables continuous patient monitoring through integration with wearable devices and remote monitoring equipment. The platform supports four communication protocols and provides sub-second alert latency for critical events.</p>
+<h3>Multi-Protocol Support</h3>
+<p>The IoMT Platform supports four industry-standard protocols ensuring compatibility with diverse device ecosystems:</p>
+<ul>
+<li>MQTT: Message Queue Telemetry Transport for efficient, reliable messaging</li>
+<li>HTTP/HTTPS: RESTful APIs for device configuration and data transmission</li>
+<li>CoAP: Constrained Application Protocol for low-power devices</li>
+<li>WebSocket: Full-duplex communication for real-time bidirectional data flow</li>
+</ul>
+<h3>Device Registration and Management</h3>
+<p>Seamless device onboarding ensures rapid deployment and patient association:</p>
+<ul>
+<li>Device Provisioning: Automated device setup with unique device identifiers</li>
+<li>Credential Generation: Secure certificate-based authentication for each device</li>
+<li>Patient Association: Binding of devices to patient records with audit trail</li>
+</ul>
+<h3>Telemetry Processing</h3>
+<p>Real-time data ingestion from wearables with intelligent processing:</p>
+<ul>
+<li>Real-time Ingestion: Continuous data streaming with 24/7 availability</li>
+<li>Stream Processing: Apache Kafka-based event streaming for high-throughput data processing</li>
+<li>Time-series Storage: Optimized storage for longitudinal vital sign trends</li>
+</ul>
+<h3>Alert Generation</h3>
+<p>Intelligent alerting ensures critical events receive immediate clinical attention:</p>
+<ul>
+<li>Anomaly Detection: Machine learning-based identification of abnormal vital sign patterns</li>
+<li>Threshold Violations: Configurable thresholds for heart rate, blood pressure, SpO2, and other parameters</li>
+<li>Alert Prioritization: Tiered alert system (critical, warning, informational) to prevent alert fatigue</li>
+<li>Sub-second Latency: Alert generation and delivery within 1 second of threshold violation</li>
+</ul>
+<h3>Device Monitoring and Health</h3>
+<p>Continuous monitoring ensures device reliability and data integrity:</p>
+<ul>
+<li>Connectivity Tracking: Real-time monitoring of device online/offline status</li>
+<li>Battery Status: Proactive alerts for low battery conditions requiring device charging</li>
+<li>Heartbeat Monitoring: Periodic health checks ensure devices are functioning properly</li>
+</ul>
+<h2>Subsystem 3: PACS/DICOM Platform - Medical Imaging Analysis</h2>
+<p>The Picture Archiving and Communication System (PACS) integrates seamlessly with existing radiology infrastructure, providing AI-powered analysis of cardiac imaging studies. The platform features six specialized agents working in parallel to process DICOM images and generate structured reports.</p>
+<h3>DICOM Ingestion</h3>
+<p>Standards-compliant medical image reception and metadata extraction:</p>
+<ul>
+<li>C-STORE Reception: DICOM C-STORE service class provider for receiving images</li>
+<li>C-FIND Queries: DICOM query/retrieve for locating prior studies</li>
+<li>Metadata Extraction: Automated extraction of patient demographics, study information, and acquisition parameters</li>
+</ul>
+<h3>Preprocessing</h3>
+<p>Image enhancement and quality optimization prepare images for AI analysis:</p>
+<ul>
+<li>Image Normalization: Standardization of intensity values and spatial resolution</li>
+<li>Quality Enhancement: Noise reduction and contrast optimization</li>
+<li>Artifact Removal: Detection and correction of motion artifacts and other image defects</li>
+</ul>
+<h3>Segmentation with 4 Parallel Agents</h3>
+<p>Automated structure identification using four parallel deep learning agents:</p>
+<ul>
+<li>Cardiac Chamber Segmentation: Delineation of left ventricle, right ventricle, left atrium, right atrium</li>
+<li>Vessel Detection: Identification of coronary arteries, aorta, and pulmonary vessels</li>
+<li>Myocardial Boundary Detection: Endocardial and epicardial contour tracing</li>
+<li>Parallel Processing: Four specialized agents working simultaneously for rapid analysis</li>
+</ul>
+<h3>Quantification</h3>
+<p>Precise cardiac measurements derived from segmented structures:</p>
+<ul>
+<li>Volume Calculations: End-diastolic volume (EDV) and end-systolic volume (ESV)</li>
+<li>Ejection Fraction Measurement: Automated EF calculation with confidence intervals</li>
+<li>Strain Analysis: Global longitudinal strain (GLS) and regional strain assessment</li>
+</ul>
+<h3>Specialized Analysis</h3>
+<p>Advanced imaging techniques providing additional diagnostic information:</p>
+<ul>
+<li>T1/T2 Mapping: Cardiac MRI tissue characterization for fibrosis and edema</li>
+<li>Calcium Scoring: Agatston score calculation from CT angiography</li>
+<li>Perfusion Analysis: Myocardial blood flow quantification from stress/rest imaging</li>
+</ul>
+<h3>Report Generation</h3>
+<p>Automated reporting with industry standards compliance:</p>
+<ul>
+<li>DICOM SR Creation: Structured reporting in DICOM Structured Report format</li>
+<li>PDF Export: Human-readable reports with key images and measurements</li>
+<li>HL7 Integration: Automated delivery of results to EMR systems via HL7 messaging</li>
+</ul>
+<h2>AI-Powered Risk Calculators - 5 CVD Event Predictors</h2>
+<p>Cardio AI incorporates five validated cardiovascular disease risk calculators, each powered by AI to provide superior predictive accuracy. All calculators deliver predictions with 95% confidence intervals across 1-year, 5-year, and 10-year time frames, with results categorized into four risk levels aligned with AHA guidelines.</p>
+<p>Key Features Across All Calculators:</p>
+<ul>
+<li>95% Confidence Intervals: All predictions include statistical confidence bounds</li>
+<li>3 Time Frames: 1-year, 5-year, and 10-year risk predictions</li>
+<li>4 Risk Categories: Low, moderate, high, very high risk stratification</li>
+<li>AHA Guidelines Aligned: 100% compliance with American Heart Association clinical practice guidelines</li>
+</ul>
+<h2>Complete Cardiac Workflow - 6-Step Integrated Process</h2>
+<p>Cardio AI orchestrates a comprehensive six-step workflow that seamlessly integrates all subsystems and agents to deliver complete cardiac assessments. The Master Orchestrator coordinates each step in real-time, ensuring data flows efficiently from initial vital signs through final treatment recommendations.</p>
+<h3>Step 1: IoMT Vitals - Real-Time Monitoring</h3>
+<p>Continuous collection of vital signs from wearable devices and remote monitoring equipment. The IoMT Platform processes heart rate, blood pressure, SpO2, and other parameters in real-time, triggering alerts for threshold violations.</p>
+<h3>Step 2: ECG Analysis - Arrhythmia Detection</h3>
+<p>The ECG Agent analyzes electrocardiogram data for STEMI/NSTEMI, arrhythmias, and conduction abnormalities. Results are immediately available to the Diagnostic Agent for integration into the clinical picture.</p>
+<h3>Step 3: Risk Calculation - 5 CVD Calculators</h3>
+<p>The Risk Agent applies all five cardiovascular risk calculators (AMI, Stroke, Heart Failure, SCD, AFib) to generate comprehensive risk profiles with 1/5/10-year predictions and 95% confidence intervals.</p>
+<h3>Step 4: Imaging - DICOM Analysis</h3>
+<p>The PACS/DICOM Platform processes cardiac imaging studies through six specialized agents, generating quantitative measurements including ejection fraction, chamber volumes, and strain analysis.</p>
+<h3>Step 5: Diagnosis - Evidence Synthesis</h3>
+<p>The Diagnostic Agent synthesizes findings from all previous steps (IoMT vitals, ECG, risk scores, imaging, lab values) to formulate differential diagnoses with supporting evidence.</p>
+<h3>Step 6: Report - Treatment Plan</h3>
+<p>The Treatment and Prognosis Agents collaborate to generate comprehensive treatment recommendations, medication protocols, and follow-up plans. The final report integrates all findings into a structured, actionable clinical document.</p>
+<h2>Platform Performance Characteristics</h2>
+<p>For technical demonstrations or platform access:</p>
+<p>Interactive Technology Explorer: cardioai-tech-explorer.vercel.app</p>
+<p>Request Demo: product-demo-request-form.vercel.app</p>
+<p>Technical Inquiries: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6a1e0f0902040506050d132a090b180e03050b0306031c0f44090507">[email&#160;protected]</a></p>
+
+        <div class="footer">
+            <p><strong>© 2025 Cardio AI. All Rights Reserved.</strong></p>
+            <p>For qu
